@@ -22,5 +22,3 @@ text = "Electrostatics Sandbox"
 text = "Coming Soon: Circuits and Magnetism"
 disabled = true
 
-[connection signal="pressed" from="VBoxContainer/PhysicsI" to="." method="_on_physics_i_pressed"]
-[connection signal="pressed" from="VBoxContainer/Electro" to="." method="_on_electro_pressed"]

@@ -4,5 +4,50 @@
 script = ExtResource("1")
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 [node name="UI" type="Control" parent="CanvasLayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 [node name="StatusLabel" type="Label" parent="CanvasLayer/UI"]
+offset_left = 12.0
+offset_top = 10.0
+offset_right = 760.0
+offset_bottom = 42.0
 text = "Loading..."
+[node name="Inputs" type="GridContainer" parent="CanvasLayer/UI"]
+offset_left = 12.0
+offset_top = 60.0
+offset_right = 360.0
+offset_bottom = 180.0
+columns = 2
+[node name="ALabel" type="Label" parent="CanvasLayer/UI/Inputs"]
+text = "A.x"
+[node name="Ax" type="SpinBox" parent="CanvasLayer/UI/Inputs"]
+[node name="AyLabel" type="Label" parent="CanvasLayer/UI/Inputs"]
+text = "A.y"
+[node name="Ay" type="SpinBox" parent="CanvasLayer/UI/Inputs"]
+[node name="BLabel" type="Label" parent="CanvasLayer/UI/Inputs"]
+text = "B.x"
+[node name="Bx" type="SpinBox" parent="CanvasLayer/UI/Inputs"]
+[node name="ByLabel" type="Label" parent="CanvasLayer/UI/Inputs"]
+text = "B.y"
+[node name="By" type="SpinBox" parent="CanvasLayer/UI/Inputs"]
+[node name="Controls" type="HBoxContainer" parent="CanvasLayer/UI"]
+offset_left = 12.0
+offset_top = 190.0
+offset_right = 700.0
+offset_bottom = 230.0
+[node name="CheckAnswer" type="Button" parent="CanvasLayer/UI/Controls"]
+text = "Check answer"
+[node name="NextLesson" type="Button" parent="CanvasLayer/UI/Controls"]
+text = "Next lesson"
+[node name="BackToMenu" type="Button" parent="CanvasLayer/UI/Controls"]
+text = "Back to module menu"
+[node name="FeedbackLabel" type="Label" parent="CanvasLayer/UI"]
+offset_left = 12.0
+offset_top = 240.0
+offset_right = 900.0
+offset_bottom = 280.0
+text = ""
